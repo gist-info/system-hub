@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>INFOHUB Sections</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h2>INFOHUB</h2>
+  <button onclick="logout()">Logout</button>
+</header>
+
+<div class="section-container">
+  <h3>Select Section</h3>
+
+  <select id="section">
+    <option>ICT 12-1</option>
+    <option>ICT 12-2</option>
+    <option>ICT 12-3</option>
+    <option>ICT 12-4</option>
+    <option>ICT 12-5</option>
+    <option>ICT 12-6</option>
+  </select>
+
+  <button onclick="searchSection()">Proceed</button>
+  <p id="msg"></p>
+</div>
+
+<script type="module" src="script.js"></script>
+</body>
+</html>

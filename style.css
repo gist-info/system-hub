@@ -1,0 +1,189 @@
+/* =========================
+   GLOBAL
+========================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+body {
+  background: #08241a;
+  color: #fdfdfd;
+}
+
+/* =========================
+   HEADER (MAROON)
+========================= */
+header {
+  background: #64121f;
+  padding: 16px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h2 {
+  color: #fffafa;
+  font-size: 20px;
+}
+
+header button {
+  padding: 8px 16px;
+  border: none;
+  background: #08241a;
+  color: #ffffff;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+header button:hover {
+  background: #061b13;
+}
+
+/* =========================
+   LOGIN
+========================= */
+.login-body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.login-card {
+  background: #051305;
+  padding: 32px;
+  width: 340px;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 18px 45px rgba(255, 255, 255, 0.2);
+}
+
+.login-card input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  border: 1px solid #000000;
+}
+
+.login-card button {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  background: #ffffff;
+  color: #000000;
+  cursor: pointer;
+}
+
+/* =========================
+   SECTION PAGE
+========================= */
+.section-container {
+  max-width: 420px;
+  margin: 80px auto;
+  background: #08241a;
+  padding: 28px;
+  border-radius: 16px;
+  text-align: center;
+  color: #ffffff;
+}
+
+.section-container select {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #000000;
+  margin-bottom: 16px;
+}
+
+.section-container button {
+  padding: 12px 18px;
+  border-radius: 8px;
+  border: none;
+  background: #2b0209;
+  color: #ececec;
+}
+
+/* =========================
+   MAIN PAGE
+========================= */
+.main-container {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 22px;
+  padding: 24px;
+}
+
+/* =========================
+   SEATING
+========================= */
+.seating-panel {
+  background: #061b13;
+  padding: 22px;
+  border-radius: 18px;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 14px;
+}
+
+.seat {
+  padding: 14px 0;
+  background: #64121f;
+  border-radius: 10px;
+  text-align: center;
+  cursor: pointer;
+  font-weight: 500;
+  color: #ffffff;
+}
+
+.seat:hover {
+  background: #08241a;
+}
+
+/* =========================
+   INFO PANEL
+========================= */
+.info-panel {
+  background: #061b13;
+  padding: 22px;
+  border-radius: 18px;
+  color: #ffffff;
+}
+
+.info-panel p {
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+/* =========================
+   CALENDAR
+========================= */
+.calendar {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 6px;
+  margin-top: 12px;
+}
+
+.day {
+  padding: 10px 0;
+  background: #64121f;
+  border-radius: 6px;
+  text-align: center;
+  cursor: pointer;
+  font-size: 13px;
+  color: #ffffff;
+}
+
+.day:hover {
+  background: #08241a;
+}
+
+.day.absent {
+  background: #e00000;
+  color: #000;
+}
